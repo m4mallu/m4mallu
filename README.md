@@ -75,6 +75,7 @@
 - [Administrative Manifest](https://github.com/m4mallu/Administrative-Manifest-DOS-Batch)
 - [Windows Product Key Finder(VBS)](https://github.com/m4mallu/windows-product-key-finder)
 - [Windows OS Booster](https://github.com/m4mallu/WinBooster)
+- [Windows Driver Management Toolkit](https://github.com/m4mallu/Windows-Driver-Management-Toolkit)
 
 </td>
 <td width="33.33%" valign="top">
