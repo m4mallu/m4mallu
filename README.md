@@ -71,10 +71,10 @@
 
 ### 🖥️ Batch / Windows
 
-- [Windows Product Key Finder](https://github.com/m4mallu/Windows-Product-Key-Finder-Batch)
+- [Windows Product Key Finder(Batch)](https://github.com/m4mallu/Windows-Product-Key-Finder-Batch)
 - [Administrative Manifest](https://github.com/m4mallu/Administrative-Manifest-DOS-Batch)
-- [Windows Product Key Finder](https://github.com/m4mallu/windows-product-key-finder)
-- [WinBooster](https://github.com/m4mallu/WinBooster)
+- [Windows Product Key Finder(VBS)](https://github.com/m4mallu/windows-product-key-finder)
+- [Windows OS Booster](https://github.com/m4mallu/WinBooster)
 
 </td>
 <td width="33.33%" valign="top">
