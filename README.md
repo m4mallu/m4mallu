@@ -55,7 +55,6 @@
 - [Python Projects](https://github.com/m4mallu/Python)
 - [License Plate Recognition](https://github.com/m4mallu/license_plate_recognition)
 - [Mozhi](https://github.com/m4mallu/mozhi)
-- [Tube](https://github.com/m4mallu/tube)
 - [Media Buddy](https://github.com/m4mallu/mediaBuddy)
 - [Clone Bot CMD](https://github.com/m4mallu/clonebot-cmd)
 
