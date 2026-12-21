@@ -90,6 +90,15 @@
 - [Ventoy](https://github.com/m4mallu/Ventoy)
 - [Profile Repository](https://github.com/m4mallu/m4mallu)
 
+</br>
+
+### 💻 Language Statistics
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=m4mallu&layout=normal&langs_count=8&hide_border=true"
+     width="100%" />
+<td width="25%" valign="top">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=m4mallu&layout=normal&langs_count=8&hide_border=true"
+       width="100%" />
+</td>
 </td>
 </tr>
 </table>
