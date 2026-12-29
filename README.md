@@ -31,6 +31,7 @@
 ### 🐍 Python
 
 - [Clone Bot](https://github.com/m4mallu/clonebot)
+- [TeleForge](https://github.com/m4mallu/TeleForge)
 
 - [Uniquify](https://github.com/m4mallu/uniquify)
 - [Broadcast Bot](https://github.com/m4mallu/broadcast-bot)
