@@ -15,6 +15,7 @@
 </h6>
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="20"/> Python |
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" width="20"/> Go |
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="20"/> Kotlin |
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="20"/> Embedded C |
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="20"/> HTML |
@@ -31,8 +32,6 @@
 ### 🐍 Python
 
 - [Clone Bot](https://github.com/m4mallu/clonebot)
-- [TeleForge](https://github.com/m4mallu/TeleForge)
-
 - [Uniquify](https://github.com/m4mallu/uniquify)
 - [Broadcast Bot](https://github.com/m4mallu/broadcast-bot)
 - [Compress PDF Bot](https://github.com/m4mallu/compress-pdf-tg-bot)
@@ -62,6 +61,11 @@
 
 </td>
 <td width="33.33%" valign="top">
+
+### 🪟 Windows Applications
+
+- [HomeServer](https://github.com/m4mallu/HomeServer)
+- [TeleForge](https://github.com/m4mallu/TeleForge)
 
 ### 📱 Kotlin / Android
 
